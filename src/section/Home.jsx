@@ -7,12 +7,7 @@ export default function Home() {
       <div className={style.slogan}>
         <h1>Bienvenue dans notre univers ecomApp</h1>
         <p>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio
-          delectus nemo odit dolorum. Aliquid illo debitis cupiditate accusamus
-          ad magni voluptate ex facere veritatis ipsa animi, nobis dolore
-          repellendus quae ut iste inventore cum maxime labore aspernatur
-          repudiandae magnam, architecto, cumque omnis. Nostrum ducimus animi,
-          quis commodi reiciendis tempora vero.
+          MRHBA BIK F ECOM APP KAYNIN DES PRODUITS B PRIX MONASIB MATALAN B 2599 dh ou ila bghiti dir contact rah kayn f site web li f deploiement f vercel
         </p>
       </div>
       <div className={style.news}>
